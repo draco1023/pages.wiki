@@ -6,7 +6,7 @@
 }
 
 使用上述样式后，所有元素无需再计算margin、padding、border带来的宽度影响，支持IE8+
-[http://caniuse.com/#search=box-sizing](http://caniuse.com/#search=box-sizing)
+"http://caniuse.com/#search=box-sizing":http://caniuse.com/#search=box-sizing
 
 Known issue:
 1. Android browsers do not calculate correctly the dimensions (width and height) of the HTML select element.
