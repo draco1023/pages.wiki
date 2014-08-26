@@ -1,9 +1,9 @@
-~* {
+<pre><code>* {
   -webkit-box-sizing: border-box;
      -moz-box-sizing: border-box;
        -o-box-sizing: border-box;
           box-sizing: border-box;
-}
+}</code></pre>
 
 使用时去除星号前的符号，github显示星号有点问题
 使用上述样式后，所有元素无需再计算margin、padding、border带来的宽度影响，支持IE8+
