@@ -9,7 +9,9 @@
 
 在tools.jar所在目录执行命令行
 <pre><code>mvn install:install-file -DgroupId=jdk.tools -DartifactId=jdk.tools -Dpackaging=jar -Dversion=1.6 -Dfile=tools.jar -DgeneratePom=true</code></pre>
+
 再添加
+
 <pre><code><dependency>
     <groupId>jdk.tools</groupId>
     <artifactId>jdk.tools</artifactId>
