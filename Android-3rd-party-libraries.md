@@ -1,9 +1,18 @@
 [androidanimations](https://github.com/daimajia/AndroidViewAnimations) 动画
+
 [ListViewAnimations](https://github.com/nhaarman/ListViewAnimations) 列表动画
+
 [picasso](https://github.com/square/picasso) 图片加载
+
 [butterknife](https://github.com/JakeWharton/butterknife) 依赖注入 view
+
 [gson](https://code.google.com/p/google-gson/) json
+
 [retrofit](http://square.github.io/retrofit/) 网络请求
+
 [EventBus](http://greenrobot.github.io/EventBus/) 订阅发布事件总线
+
 [ActiveAndroid](http://www.activeandroid.com/) ORM
+
 [universalimageloader](https://github.com/nostra13/Android-Universal-Image-Loader) 图片加载 可配置性强于picasso
+
