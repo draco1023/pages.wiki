@@ -4,7 +4,7 @@
 
 [picasso](https://github.com/square/picasso) 图片加载
 
-[butterknife](https://github.com/JakeWharton/butterknife) 依赖注入 view
+[butterknife](https://github.com/JakeWharton/butterknife) 依赖注入 view 依赖少 [比较](http://java.dzone.com/articles/dependency-injection-roboguice)
 
 [gson](https://code.google.com/p/google-gson/) json
 
@@ -17,3 +17,5 @@
 [universalimageloader](https://github.com/nostra13/Android-Universal-Image-Loader) 图片加载 可配置性强于picasso
 
 [Ultra Pull To Refresh](https://github.com/liaohuqiu/android-Ultra-Pull-To-Refresh) 下拉刷新
+
+[dagger](https://github.com/square/dagger) Ioc 类似spring
