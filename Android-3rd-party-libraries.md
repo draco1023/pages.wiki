@@ -21,3 +21,5 @@
 [dagger](https://github.com/square/dagger) Ioc 类似spring
 
 [twoway-view](https://github.com/lucasr/twoway-view/) RecyclerView实现
+
+[sticky-headers-recyclerview](https://github.com/timehop/sticky-headers-recyclerview)  分组RecyclerView
