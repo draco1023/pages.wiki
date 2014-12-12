@@ -54,3 +54,4 @@
 
 [script language for android](https://github.com/damonkohler/sl4a) 脚本引擎
 
+[AndroidAssetStudio](http://romannurik.github.io/AndroidAssetStudio/) 图片资源生成
