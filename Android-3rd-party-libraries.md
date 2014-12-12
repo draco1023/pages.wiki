@@ -16,6 +16,10 @@
 
 [ActiveAndroid](http://www.activeandroid.com/) ORM
 
+[ormlite](http://ormlite.com/) ORM
+
+[greendao](http://greendao-orm.com/) ORM
+
 [universalimageloader](https://github.com/nostra13/Android-Universal-Image-Loader) 图片加载 可配置性强于picasso
 
 [Ultra Pull To Refresh](https://github.com/liaohuqiu/android-Ultra-Pull-To-Refresh) 下拉刷新
@@ -45,3 +49,8 @@
 [cutandslice](http://www.cutandslice.me/) PS切图
 
 [sketch-mobile-assets](https://github.com/pixi-stix/sketch-mobile-assets) sketch切图
+
+[achartengine](https://code.google.com/p/achartengine/) 图表
+
+[script language for android](https://github.com/damonkohler/sl4a) 脚本引擎
+
