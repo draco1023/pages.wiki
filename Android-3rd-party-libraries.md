@@ -41,3 +41,7 @@
 [appium](http://appium.io/) 测试
 
 [robolectric](http://robolectric.org/) 测试
+
+[cutandslice](http://www.cutandslice.me/) PS切图
+
+[sketch-mobile-assets](https://github.com/pixi-stix/sketch-mobile-assets) sketch切图
