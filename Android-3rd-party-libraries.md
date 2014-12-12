@@ -35,3 +35,9 @@
 [RxAndroid](https://github.com/ReactiveX/RxAndroid) Rx
 
 [crashlytics](http://try.crashlytics.com/sdk-android/) 崩溃报告
+
+[mockito](https://github.com/mockito/mockito) 测试
+
+[appium](http://appium.io/) 测试
+
+[robolectric](http://robolectric.org/) 测试
