@@ -8,9 +8,11 @@
 
 [gson](https://code.google.com/p/google-gson/) json
 
-[retrofit](http://square.github.io/retrofit/) 网络请求
+[retrofit](http://square.github.io/retrofit/) 网络请求 Rest客户端
 
 [EventBus](http://greenrobot.github.io/EventBus/) 订阅发布事件总线
+
+[otto](https://github.com/square/otto) 基于Guava的事件总线
 
 [ActiveAndroid](http://www.activeandroid.com/) ORM
 
@@ -25,3 +27,11 @@
 [sticky-headers-recyclerview](https://github.com/timehop/sticky-headers-recyclerview)  分组RecyclerView
 
 [UltimateAndroid](https://github.com/cymcsg/UltimateAndroid) 大杂烩 包含了butterknife、AsyncHttp、universalimageloader等
+
+[CircleImageView](https://github.com/hdodenhof/CircleImageView) 圆形图标
+
+[PagerSlidingTabStrip](https://github.com/astuetz/PagerSlidingTabStrip) 可滑动Tab
+
+[RxAndroid](https://github.com/ReactiveX/RxAndroid) Rx
+
+[crashlytics](http://try.crashlytics.com/sdk-android/) 崩溃报告
