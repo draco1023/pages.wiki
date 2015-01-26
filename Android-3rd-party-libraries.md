@@ -52,6 +52,8 @@
 
 [achartengine](https://code.google.com/p/achartengine/) 图表
 
+[MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) 图表
+
 [script language for android](https://github.com/damonkohler/sl4a) 脚本引擎
 
 [AndroidAssetStudio](http://romannurik.github.io/AndroidAssetStudio/) 图片资源生成
