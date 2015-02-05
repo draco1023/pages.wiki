@@ -63,3 +63,9 @@
 [Masaccio](https://github.com/Subito-it/Masaccio) 截取图片中的人物面部
 
 [Context-Menu.Android](https://github.com/Yalantis/Context-Menu.Android) 动画菜单
+
+[material-dialogs](https://github.com/afollestad/material-dialogs) 弹出窗口
+
+[CircleMenu](https://github.com/hongyangAndroid/Android-CircleMenu) 环形菜单
+
+[soas](https://github.com/MostafaGazar/soas) 学习实例
