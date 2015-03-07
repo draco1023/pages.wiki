@@ -8,6 +8,8 @@
 
 [gson](https://code.google.com/p/google-gson/) json
 
+[LoganSquare](https://github.com/bluelinelabs/LoganSquare) json
+
 [retrofit](http://square.github.io/retrofit/) 网络请求 Rest客户端
 
 [EventBus](http://greenrobot.github.io/EventBus/) 订阅发布事件总线
@@ -75,3 +77,5 @@
 [Carbon](https://github.com/ZieIony/Carbon) Material Design 2.1+
 
 [NavigationDrawer-MaterialDesign](https://github.com/rudsonlive/NavigationDrawer-MaterialDesign) 抽屉式侧边栏
+
+[hugo](https://github.com/JakeWharton/hugo) 调试日志注解
