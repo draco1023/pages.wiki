@@ -70,6 +70,8 @@
 
 [dialogplus](https://github.com/orhanobut/dialogplus) 弹出窗口
 
+[pugnotification](https://github.com/halysongoncalves/pugnotification) 通知
+
 [CircleMenu](https://github.com/hongyangAndroid/Android-CircleMenu) 环形菜单
 
 [soas](https://github.com/MostafaGazar/soas) 学习实例
