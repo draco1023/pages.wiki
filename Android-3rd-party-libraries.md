@@ -83,3 +83,7 @@
 [NavigationDrawer-MaterialDesign](https://github.com/rudsonlive/NavigationDrawer-MaterialDesign) 抽屉式侧边栏
 
 [hugo](https://github.com/JakeWharton/hugo) 调试日志注解
+
+[MultiCardMenu](https://github.com/wujingchao/MultiCardMenu) 卡片菜单
+
+[DropDownMenu](https://github.com/JayFang1993/DropDownMenu) 下拉菜单
