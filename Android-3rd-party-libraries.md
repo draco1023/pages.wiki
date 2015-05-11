@@ -87,3 +87,9 @@
 [MultiCardMenu](https://github.com/wujingchao/MultiCardMenu) 卡片菜单
 
 [DropDownMenu](https://github.com/JayFang1993/DropDownMenu) 下拉菜单
+
+[ElasticDownload](https://github.com/Tibolte/ElasticDownload) 下载Loading
+
+[AndroidFlowLayout](https://github.com/LyndonChin/AndroidFlowLayout) 流式布局
+
+[loadtoast](https://github.com/code-mc/loadtoast) Loading
