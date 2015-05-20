@@ -93,3 +93,9 @@
 [AndroidFlowLayout](https://github.com/LyndonChin/AndroidFlowLayout) 流式布局
 
 [loadtoast](https://github.com/code-mc/loadtoast) Loading
+
+[discrollview](https://github.com/flavienlaurent/discrollview) 并行滚动
+
+[FoldableLayout](https://github.com/alexvasilkov/FoldableLayout) 折纸效果
+
+[android-collapse-calendar-view](https://github.com/blazsolar/android-collapse-calendar-view) 可折叠日历
