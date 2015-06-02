@@ -99,3 +99,21 @@
 [FoldableLayout](https://github.com/alexvasilkov/FoldableLayout) 折纸效果
 
 [android-collapse-calendar-view](https://github.com/blazsolar/android-collapse-calendar-view) 可折叠日历
+
+[Android-NiceTab](https://github.com/RobotAmiee/Android-NiceTab) Material Tab
+
+[BGARefreshLayout-Android](https://github.com/bingoogolapple/BGARefreshLayout-Android) Loading
+
+[AnimateCheckBox](https://github.com/hanks-zyh/AnimateCheckBox) Checkbox
+
+[ShareLoginLib](https://github.com/lingochamp/ShareLoginLib) 社会化分享
+
+[SelectorInjection](https://github.com/tianzhijiexian/SelectorInjection) selector
+
+[android-task](https://github.com/vRallev/android-task) 后台任务
+
+[DatePicker](https://github.com/AigeStudio/DatePicker) 日历
+
+[material-calendarview](https://github.com/prolificinteractive/material-calendarview) 日历
+
+[MultiThreadDownloader](https://github.com/AigeStudio/MultiThreadDownloader) 下载
