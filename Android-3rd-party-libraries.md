@@ -117,3 +117,9 @@
 [material-calendarview](https://github.com/prolificinteractive/material-calendarview) 日历
 
 [MultiThreadDownloader](https://github.com/AigeStudio/MultiThreadDownloader) 下载
+
+[bottomsheet](https://github.com/Flipboard/bottomsheet) 底部视图
+
+[AppIntro](https://github.com/PaoloRotolo/AppIntro) 引导页
+
+[SublimePicker](https://github.com/vikramkakkar/SublimePicker) 日历，可选频率
