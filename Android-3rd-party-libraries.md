@@ -122,4 +122,6 @@
 
 [AppIntro](https://github.com/PaoloRotolo/AppIntro) 引导页
 
+[ProductTour](https://github.com/matrixxun/ProductTour) 引导页
+
 [SublimePicker](https://github.com/vikramkakkar/SublimePicker) 日历，可选频率
