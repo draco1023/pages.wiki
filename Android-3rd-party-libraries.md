@@ -127,3 +127,11 @@
 [ProductTour](https://github.com/matrixxun/ProductTour) 引导页
 
 [SublimePicker](https://github.com/vikramkakkar/SublimePicker) 日历，可选频率
+
+[GuillotineMenu-Android](https://github.com/Yalantis/GuillotineMenu-Android) 镰刀式菜单
+
+[ExpandableSelector](https://github.com/Karumi/ExpandableSelector) 展开选项，类似Fab
+
+[material-animated-switch](https://github.com/glomadrian/material-animated-switch) 开关
+
+[Android-ActionItemBadge](https://github.com/mikepenz/Android-ActionItemBadge) 气泡
