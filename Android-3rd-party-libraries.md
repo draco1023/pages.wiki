@@ -78,6 +78,8 @@
 
 [freepager](https://github.com/alexzaitsev/freepager) ViewPager
 
+[RecyclerViewPager](https://github.com/lsjwzh/RecyclerViewPager) ViewPager
+
 [Carbon](https://github.com/ZieIony/Carbon) Material Design 2.1+
 
 [NavigationDrawer-MaterialDesign](https://github.com/rudsonlive/NavigationDrawer-MaterialDesign) 抽屉式侧边栏
