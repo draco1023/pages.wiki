@@ -135,3 +135,5 @@
 [material-animated-switch](https://github.com/glomadrian/material-animated-switch) 开关
 
 [Android-ActionItemBadge](https://github.com/mikepenz/Android-ActionItemBadge) 气泡
+
+[Android-StepsView](https://github.com/anton46/Android-StepsView) 分步视图
